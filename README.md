@@ -1,0 +1,3 @@
+This project demonstrates the application of financial data analysis using Power BI, highlighting key concepts such as trend analysis, volatility measurement, and performance comparison. It showcases the ability to transform raw stock data into meaningful business insights.<img width="894" height="488" alt="stock pb 3" src="https://github.com/user-attachments/assets/2cf7586d-b440-427e-a1f1-e86a62801a84" />
+<img width="889" height="490" alt="stock pb 2" src="https://github.com/user-attachments/assets/f93f8001-0eb3-4ec3-a12a-6728322439f3" />
+<img width="886" height="488" alt="stock pb 1" src="https://github.com/user-attachments/assets/f8003f06-e8ab-40dc-8e62-c6b8abbd9e24" />
